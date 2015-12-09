@@ -13,3 +13,8 @@ if you want to remove the platform:
 >cordova platform rm android
 
 Step 4: Import the project to eclipse
+Step 5: Add plugin in the project
+cordova plugin add ../
+
+> cordova plugin list
+> cordova -version
