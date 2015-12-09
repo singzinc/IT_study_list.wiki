@@ -23,8 +23,12 @@ Study List
 * Phonegap
 
 # Search engine
-Solr VS Elasticsearch
+* Solr
+* Elasticsearch
+* Lucene
 
 # Deployment and continuous integration
-* docker VS jenkins
-* maven
+* docker
+* jenkins
+* Maven
+* jfrog artifactory
