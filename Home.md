@@ -26,6 +26,7 @@ Study List
 # Testing
 * Junit
 * jbehave
+* Jmeter
 
 # Search engine
 * Solr
