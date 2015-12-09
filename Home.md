@@ -3,19 +3,32 @@ Study List
 # Web service
 * Spring MVC
 * Hibernate
-* struts
+* Struts
 * SOP
 
 # Javascript
-* angularjs
-* nodejs
+* Angularjs
+* Nodejs
+* Pdf.js
+* Jqplot
+* Mozilla Popcorn
 
 # Web server
 * AeroGear
 * Apache ActiveMQ
 * Tomcat
+* Apache2
 * JBoss
 * Apache LDAP
+
+# Template engine
+* Bootstrap
+* Sitemesh
+* Thymeleaf
+
+# Logging
+* Log4j
+* slf4j
 
 # Data minding
 * R
@@ -39,3 +52,7 @@ Study List
 * jenkins
 * Maven
 * jfrog artifactory
+
+# Web Tool
+* httpClient
+* Apache POI
