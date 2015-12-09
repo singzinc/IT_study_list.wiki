@@ -8,6 +8,7 @@ Study List
 
 # Javascript
 * angularjs
+* nodejs
 
 # Web server
 * AeroGear
