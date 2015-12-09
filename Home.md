@@ -9,6 +9,7 @@ Solr VS Elasticsearch
 # Web service
 * Spring MVC
 * Hibernate
+* struts
 * SOP
 
 # Javascript
