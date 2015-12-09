@@ -16,5 +16,18 @@ Step 4: Import the project to eclipse
 Step 5: Add plugin in the project
 cordova plugin add ../
 
+
+
+
+
+
 > cordova plugin list
 > cordova -version
+
+
+command list 
+##update cordova
+>npm install -g cordova
+
+##update cordova at exactly version
+>npm install -g cordova@3.6.3-0.2.13
