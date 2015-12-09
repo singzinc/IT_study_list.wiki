@@ -26,8 +26,15 @@ cordova plugin add ../
 
 
 command list 
-##update cordova
+###update cordova
 >npm install -g cordova
 
-##update cordova at exactly version
+###update cordova at exactly version
 >npm install -g cordova@3.6.3-0.2.13
+
+### update the platform 
+>cordova update platform android
+
+>cordova compile<br>
+>cordova run
+
