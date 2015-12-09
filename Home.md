@@ -5,6 +5,7 @@ Solr VS Elasticsearch
 
 # Deployment and continuous integration
 * docker VS jenkins
+* maven
 
 # Web service
 * Spring MVC
