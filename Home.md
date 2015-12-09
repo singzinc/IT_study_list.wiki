@@ -4,25 +4,25 @@ Study List
 Solr VS Elasticsearch
 
 # Deployment and continuous integration
-docker VS jenkins
+* docker VS jenkins
 
 # Web service
-Spring MVC
-Hibernate
-SOP
+* Spring MVC
+* Hibernate
+* SOP
 
 # Javascript
-angularjs
+* angularjs
 
 # Web server
-AeroGear
-Apache ActiveMQ
-Tomcat
-JBoss
+* AeroGear
+* Apache ActiveMQ
+* Tomcat
+* JBoss
 
 # Data minding
-R
-Hadoop
+* R
+* Hadoop
 
 # Android
-Phonegap
+* Phonegap
