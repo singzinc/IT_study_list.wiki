@@ -1,12 +1,5 @@
 Study List 
 
-# Search engine
-Solr VS Elasticsearch
-
-# Deployment and continuous integration
-* docker VS jenkins
-* maven
-
 # Web service
 * Spring MVC
 * Hibernate
@@ -28,3 +21,10 @@ Solr VS Elasticsearch
 
 # Android
 * Phonegap
+
+# Search engine
+Solr VS Elasticsearch
+
+# Deployment and continuous integration
+* docker VS jenkins
+* maven
