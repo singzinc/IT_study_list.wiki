@@ -1,11 +1,28 @@
-Welcome to the study_list wiki!
+Study List 
 
-Study List
-
+# Search engine
 Solr VS Elasticsearch
+
+# Deployment and continuous integration
 docker VS jenkins
 
+# Web service
 Spring MVC
+Hibernate
 SOP
 
+# Javascript
+angularjs
+
+# Web server
 AeroGear
+Apache ActiveMQ
+Tomcat
+JBoss
+
+# Data minding
+R
+Hadoop
+
+# Android
+Phonegap
