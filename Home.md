@@ -15,6 +15,7 @@ Study List
 * Apache ActiveMQ
 * Tomcat
 * JBoss
+* Apache LDAP
 
 # Data minding
 * R
