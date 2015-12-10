@@ -56,3 +56,13 @@ Study List
 # Web Tool
 * httpClient
 * Apache POI
+
+# Security Tool Chain
+*PMD 
+*Findbugs
+*OWASP
+*RatProxy
+*w3af
+*sqlmap
+*BDD-Security
+*Gauntlt
