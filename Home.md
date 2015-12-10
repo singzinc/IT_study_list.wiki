@@ -58,15 +58,15 @@ Study List
 * Apache POI
 
 # Security Tool Chain
-*PMD 
-*Findbugs
-*OWASP
-*RatProxy
-*w3af
-*sqlmap
-*BDD-Security
-*Gauntlt
-*ssltest
+* PMD 
+* Findbugs
+* OWASP
+* RatProxy
+* w3af
+* sqlmap
+* BDD-Security
+* Gauntlt
+* ssltest
 
 
 reference : https://dzone.com/articles/the-developers-security-tool-chain
