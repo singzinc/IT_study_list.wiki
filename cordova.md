@@ -33,7 +33,8 @@ command list
 >npm install -g cordova@3.6.3-0.2.13
 
 ### update the platform 
->cordova update platform android
+>cordova platform update android
+>cordova platform update android@4.1.0
 
 >cordova compile<br>
 >cordova run
