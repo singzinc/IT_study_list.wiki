@@ -34,6 +34,7 @@ command list
 
 ### update the platform 
 >cordova platform update android
+
 >cordova platform update android@4.1.0
 
 >cordova compile<br>
