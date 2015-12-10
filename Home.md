@@ -52,6 +52,7 @@ Study List
 * jenkins
 * Maven
 * jfrog artifactory
+* gradle
 
 # Web Tool
 * httpClient
