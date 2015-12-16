@@ -21,6 +21,7 @@ Study List
 * Apache2
 * JBoss
 * Apache LDAP
+* Siwpas (short for Simple Web Profile Application Server) 
 
 # Template engine
 * Bootstrap
