@@ -13,6 +13,7 @@ Study List
 * Pdf.js
 * Jqplot
 * Mozilla Popcorn
+* react.js
 
 # Web server
 * AeroGear
@@ -79,6 +80,17 @@ Study List
 #Server
 * Linux
 * AWS 
+
+#Cloud computing 
+* OpenStack (Infrastructure)
+* CloudStack (Infrastructure)
+* Cloud Foundry (Platform)
+* Docker (virtualization)
+* KVM (virtualization)
+* Apache Mesos
+* Jenkins (DevOps)
+* MongoDB (Database)
+* CouchDB (Database)
 
 # Other tool
 * restclient
