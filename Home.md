@@ -70,6 +70,10 @@ Study List
 * BDD-Security
 * Gauntlt
 * ssltest
+
+# Security Tool in CI Level
+* BDD-Security http://www.continuumsecurity.net/bdd-intro.html
+* Gauntlt http://gauntlt.org/
 * Zapper is a Jenkins Continuous Integration system plugin that helps you run OWASP ZAP as part of your automated security assessment regime (https://wiki.jenkins-ci.org/display/JENKINS/Zapper+Plugin)
 
 #Server
