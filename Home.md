@@ -98,4 +98,7 @@ Study List
 * ApplicationAdvanced REST client
 * Hawkular (System monitor) http://www.hawkular.org/docs/overview.html
 
+# Eclipse
+* DBeaver
+
 reference : https://dzone.com/articles/the-developers-security-tool-chain
