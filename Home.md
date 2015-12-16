@@ -4,7 +4,8 @@ Study List
 * Spring MVC
 * Hibernate
 * Struts
-* SOP
+* spring Aspect Oriented Programming (AOP)
+* spring Service Oriented Architecture (SOA)
 
 # Javascript
 * Angularjs
@@ -68,6 +69,10 @@ Study List
 * BDD-Security
 * Gauntlt
 * ssltest
+
+#Server
+* Linux
+* AWS 
 
 
 reference : https://dzone.com/articles/the-developers-security-tool-chain
