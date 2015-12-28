@@ -103,3 +103,9 @@ Study List
 * DBeaver
 
 reference : https://dzone.com/articles/the-developers-security-tool-chain
+
+
+
+# Others
+* Neo4j
+* Shiny
