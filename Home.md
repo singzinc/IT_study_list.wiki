@@ -44,6 +44,7 @@ Study List
 * Junit
 * jbehave
 * Jmeter
+* Selenium http://www.seleniumhq.org/
 
 # Search engine
 * Solr
