@@ -102,6 +102,7 @@ Study List
 * Postman
 * ApplicationAdvanced REST client
 * Hawkular (System monitor) http://www.hawkular.org/docs/overview.html
+* Swagger http://swagger.io/
 
 # Eclipse
 * DBeaver
