@@ -11,7 +11,10 @@ Use dependency management imports to modularise your dependencyManagment section
 
 > http://blog.lanyonm.org/articles/2015/12/22/continuous-security-owasp-java-vulnerability-check.html
 
-
 # Maven Encrypting Passwords
 
 > http://blog.sonatype.com/2009/10/maven-tips-and-tricks-encrypting-passwords/#.VpdMbfl97IU
+
+# Apache Maven PMD Plugin
+
+> https://maven.apache.org/plugins/maven-pmd-plugin/
