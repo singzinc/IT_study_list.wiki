@@ -10,3 +10,8 @@ Use dependency management imports to modularise your dependencyManagment section
 # Continuous Security with OWASP's Dependency Check Maven Plugin
 
 > http://blog.lanyonm.org/articles/2015/12/22/continuous-security-owasp-java-vulnerability-check.html
+
+
+# Maven Encrypting Passwords
+
+> http://blog.sonatype.com/2009/10/maven-tips-and-tricks-encrypting-passwords/#.VpdMbfl97IU
