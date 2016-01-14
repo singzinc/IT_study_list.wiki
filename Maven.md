@@ -18,3 +18,9 @@ Use dependency management imports to modularise your dependencyManagment section
 # Apache Maven PMD Plugin
 
 > https://maven.apache.org/plugins/maven-pmd-plugin/
+
+
+# Codehaus Sonar
+
+> http://www.sw-engineering-candies.com/blog-1/comparison-of-findbugs-pmd-and-checkstyle
+> http://www.sonarqube.org/
