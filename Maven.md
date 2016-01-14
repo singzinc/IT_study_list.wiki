@@ -1,4 +1,5 @@
-* POM management
+# POM management
+
 Create a parent pom to move things like the plugins, pluginManagment and dependencyManagement sections
 
 > http://maven.apache.org/guides/introduction/introduction-to-the-pom.html#Project_Inheritance
@@ -6,6 +7,6 @@ Create a parent pom to move things like the plugins, pluginManagment and depende
 Use dependency management imports to modularise your dependencyManagment section
 
 
-* Continuous Security with OWASP's Dependency Check Maven Plugin
+# Continuous Security with OWASP's Dependency Check Maven Plugin
 
 > http://blog.lanyonm.org/articles/2015/12/22/continuous-security-owasp-java-vulnerability-check.html
