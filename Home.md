@@ -23,6 +23,7 @@ Study List
 * JBoss
 * Apache LDAP
 * Siwpas (short for Simple Web Profile Application Server) 
+* Squid (Caching Reverse Proxy)
 
 # Template engine
 * Bootstrap
