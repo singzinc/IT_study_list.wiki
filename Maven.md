@@ -24,3 +24,7 @@ Use dependency management imports to modularise your dependencyManagment section
 
 > http://www.sw-engineering-candies.com/blog-1/comparison-of-findbugs-pmd-and-checkstyle
 > http://www.sonarqube.org/
+
+# Run Grunt & Bower tasks during Maven build
+
+> http://o.zasadnyy.com/blog/maven-grunt-bower/
