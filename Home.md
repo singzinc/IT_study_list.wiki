@@ -65,6 +65,7 @@ Study List
 # Web Tool
 * httpClient
 * Apache POI
+* openrefine http://openrefine.org/documentation.html
 
 # Security
 * HMAC-Based One-time Password
