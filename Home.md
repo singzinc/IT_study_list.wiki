@@ -7,6 +7,7 @@ Study List
 * spring Aspect Oriented Programming (AOP)
 * spring Service Oriented Architecture (SOA)
 * spark
+* Apache Kafka http://kafka.apache.org/
 
 # Javascript
 * Angularjs
