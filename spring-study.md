@@ -9,3 +9,6 @@
 
 # CORS support in Spring Framework
 > https://spring.io/blog/2015/06/08/cors-support-in-spring-framework
+
+# spring-security-and-angular-js
+> https://spring.io/guides/tutorials/spring-security-and-angular-js/
