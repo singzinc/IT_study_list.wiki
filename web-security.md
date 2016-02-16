@@ -9,3 +9,5 @@
 
 # OWASP Test Guide
 > https://www.owasp.org/images/5/52/OWASP_Testing_Guide_v4.pdf
+
+# CSRF and CORS and XSS
