@@ -132,3 +132,7 @@ reference : https://dzone.com/articles/the-developers-security-tool-chain
 
 # Jboss
 * hawkular http://www.hawkular.org/
+
+# Machine Learning 
+* Apache Mahout http://mahout.apache.org/
+Apache Mahout is a library for scalable machine learning. Originally a subproject of Apache Lucene (a high-performance text search engine library)
