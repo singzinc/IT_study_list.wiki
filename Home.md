@@ -42,7 +42,7 @@ Study List
 * Hadoop
 
 # Android
-* Phonegap
+* Phonega
 
 # Testing
 * Junit
@@ -67,6 +67,7 @@ Study List
 * httpClient
 * Apache POI
 * openrefine http://openrefine.org/documentation.html
+* APIMAN http://www.apiman.io/latest/
 
 # Security
 * HMAC-Based One-time Password
