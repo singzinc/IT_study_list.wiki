@@ -22,11 +22,17 @@ Study List
 * Apache ActiveMQ
 * Tomcat
 * Apache2
-* JBoss
+* JBoss EAP
+* wildfly
+* APIMan
+* Jetty
 * Apache LDAP
 * Siwpas (short for Simple Web Profile Application Server) 
 * Squid (Caching Reverse Proxy)
 * Apache Traffic Server vs Squid
+
+# Machine learning
+* Apache Mahout
 
 # Template engine
 * Bootstrap
