@@ -78,6 +78,7 @@ Study List
 # Security
 * HMAC-Based One-time Password
 * Time-based One-time Password
+* https://blog.cloudflare.com/keyless-ssl-the-nitty-gritty-technical-details/
 
 # Security Tool Chain
 * PMD 
