@@ -144,3 +144,7 @@ reference : https://dzone.com/articles/the-developers-security-tool-chain
 # Machine Learning 
 * Apache Mahout http://mahout.apache.org/
 Apache Mahout is a library for scalable machine learning. Originally a subproject of Apache Lucene (a high-performance text search engine library)
+
+
+# Quantitative analysts
+* QSTK (QuantSoftware ToolKit) http://wiki.quantsoftware.org/index.php?title=QuantSoftware_ToolKit
