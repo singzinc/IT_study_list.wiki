@@ -150,3 +150,4 @@ Apache Mahout is a library for scalable machine learning. Originally a subprojec
 
 # Quantitative analysts
 * QSTK (QuantSoftware ToolKit) http://wiki.quantsoftware.org/index.php?title=QuantSoftware_ToolKit
+* OpenGamma - Strata https://github.com/OpenGamma/Strata
