@@ -79,6 +79,8 @@ Study List
 * HMAC-Based One-time Password
 * Time-based One-time Password
 * https://blog.cloudflare.com/keyless-ssl-the-nitty-gritty-technical-details/
+* Stanford Javascript Crypto Library 
+> https://bitwiseshiftleft.github.io/sjcl/
 
 # Security Tool Chain
 * PMD 
