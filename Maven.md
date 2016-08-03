@@ -28,3 +28,8 @@ Use dependency management imports to modularise your dependencyManagment section
 # Run Grunt & Bower tasks during Maven build
 
 > http://o.zasadnyy.com/blog/maven-grunt-bower/
+
+
+# command
+> mvn archetype:create-from-project
+> mvn archetype:update-local-catalog
