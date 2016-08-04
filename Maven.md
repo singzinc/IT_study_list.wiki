@@ -33,3 +33,4 @@ Use dependency management imports to modularise your dependencyManagment section
 # command
 > mvn archetype:create-from-project
 > mvn archetype:update-local-catalog
+> mvn install
