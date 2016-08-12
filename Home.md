@@ -60,6 +60,8 @@ Study List
 * Solr
 * Elasticsearch
 * Lucene
+* General Architecture for text engineering 
+> https://gate.ac.uk/science.html
 
 # Deployment and continuous integration
 * docker
