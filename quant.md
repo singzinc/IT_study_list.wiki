@@ -20,3 +20,9 @@
 > http://epchan.blogspot.hk/
 
 > http://vse.marketwatch.com/
+
+
+***
+
+
+> http://www.learnpython.org/
