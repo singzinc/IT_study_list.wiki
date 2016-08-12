@@ -10,3 +10,13 @@
 > http://matplotlib.org/
 
 > http://pandas.pydata.org/
+
+
+***
+
+
+> https://augmentedtrader.com/
+
+> http://epchan.blogspot.hk/
+
+> http://vse.marketwatch.com/
