@@ -70,6 +70,7 @@ Study List
 * jfrog artifactory
 * gradle
 * wro4j  > http://alexo.github.io/wro4j/
+* Spinnaker - http://www.spinnaker.io/
 
 # Web Tool
 * httpClient
