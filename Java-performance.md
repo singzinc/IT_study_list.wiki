@@ -35,3 +35,10 @@ https://visualvm.java.net/gettingstarted.html?Java_VisualVM
 > http://stackoverflow.com/questions/16587711/how-to-run-visualvm-eclipse-plugin
 > http://tomcat.apache.org/tomcat-6.0-doc/monitoring.html
 > https://blog.idrsolutions.com/2013/05/setting-up-visualvm-in-under-5-minutes/
+
+
+
+# Keyword
+
+### heap dump
+>"heap dump snapshot", which is essentially a complete dump of all the objects in the Java heap at a given time.
