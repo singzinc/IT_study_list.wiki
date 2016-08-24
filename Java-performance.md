@@ -14,9 +14,24 @@
 > java -XX:+PrintFlagsFinal -version | grep -iE 'HeapSize|PermSize|ThreadStackSi
 
 
+
+***
+
+## JConsole
+> https://docs.oracle.com/javase/8/docs/technotes/guides/management/jconsole.html
+
+
 ***
 
 #java visual vm
 > {JAVA_HOME}/jdk/bin/jvisualvm.exe
 
 https://visualvm.java.net/gettingstarted.html?Java_VisualVM
+
+
+
+
+## VisualVM Eclipse Plugin
+> http://stackoverflow.com/questions/16587711/how-to-run-visualvm-eclipse-plugin
+> http://tomcat.apache.org/tomcat-6.0-doc/monitoring.html
+> https://blog.idrsolutions.com/2013/05/setting-up-visualvm-in-under-5-minutes/
