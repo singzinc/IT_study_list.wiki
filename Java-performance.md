@@ -42,3 +42,11 @@ https://visualvm.java.net/gettingstarted.html?Java_VisualVM
 
 ### heap dump
 >"heap dump snapshot", which is essentially a complete dump of all the objects in the Java heap at a given time.
+
+
+***
+
+
+
+## Java Management Extensions (JMX) Technology
+> http://www.oracle.com/technetwork/articles/java/javamanagement-140525.html
