@@ -55,6 +55,8 @@ Study List
 * jbehave
 * Jmeter
 * Selenium http://www.seleniumhq.org/
+* easymock 
+* powerMock
 
 # Search engine
 * Solr
