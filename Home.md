@@ -57,6 +57,7 @@ Study List
 * Selenium http://www.seleniumhq.org/
 * easymock 
 * powerMock
+* appium http://appium.io/index.html?lang=en
 
 # Search engine
 * Solr
