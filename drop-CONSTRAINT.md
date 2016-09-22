@@ -1,4 +1,4 @@
-> drop CONSTRAINT
+> # drop CONSTRAINT
 
 
 
@@ -17,24 +17,21 @@ PRINT @sql;
 > drop table
 
 
+`USE [DB_name]`
 
+`declare @cmd varchar(4000)`
+`declare cmds cursor for `
+`select 'drop table [' + Table_Name + ']'`
+`from INFORMATION_SCHEMA.TABLES`
+`where Table_Name like 'prefix%'`
 
-USE [m_service]
-
-declare @cmd varchar(4000)
-declare cmds cursor for 
-select 'drop table [' + Table_Name + ']'
-from INFORMATION_SCHEMA.TABLES
-where Table_Name like 'fwd%'
-
-open cmds
-while 1=1
-begin
-    fetch cmds into @cmd
-    if @@fetch_status != 0 break
-    exec(@cmd)
-end
-close cmds;
-deallocate cmds
-
+`open cmds`
+`while 1=1`
+`begin`
+    `fetch cmds into @cmd`
+    `if @@fetch_status != 0 break`
+    `exec(@cmd)`
+`end`
+`close cmds;`
+`deallocate cmds`
 
