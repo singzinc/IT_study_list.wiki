@@ -165,3 +165,4 @@ Apache Mahout is a library for scalable machine learning. Originally a subprojec
 * Trafodion
 * Clustrix
 * NuoDB
+* Cassandra
