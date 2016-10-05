@@ -52,6 +52,7 @@ Study List
 
 # Testing
 * Junit
+* DBUnit
 * jbehave
 * Jmeter
 * Selenium http://www.seleniumhq.org/
