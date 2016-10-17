@@ -39,3 +39,15 @@ deallocate cmds
 ***
 
 
+
+
+DECLARE @sql NVARCHAR(MAX) = N'';
+
+SELECT @sql += N'
+DROP TABLE ' + QUOTENAME(OBJECT_SCHEMA_NAME(parent_object_id))
+    + '.' + QUOTENAME(OBJECT_NAME(parent_object_id))+ ';'
+FROM sys.foreign_keys;
+
+PRINT @sql;
+
+
