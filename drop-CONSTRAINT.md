@@ -69,3 +69,19 @@ PRINT @sql;
 
 
 
+***
+
+drop table
+use "DB name"
+
+DECLARE @sql NVARCHAR(MAX) = N'';
+
+SELECT @sql += N'
+DROP TABLE  ' + TABLE_SCHEMA
+    + '.' + TABLE_NAME + ';'
+FROM INFORMATION_SCHEMA.TABLES;
+
+PRINT @sql;
+
+
+
