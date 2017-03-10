@@ -2,6 +2,7 @@ Study List
 
 # Web service
 * Spring MVC
+* Spring cloud
 * Hibernate
 * Struts
 * spring Aspect Oriented Programming (AOP)
@@ -86,6 +87,7 @@ Study List
 * HMAC-Based One-time Password
 * Time-based One-time Password
 * https://blog.cloudflare.com/keyless-ssl-the-nitty-gritty-technical-details/
+* https://blog.risingstack.com/web-authentication-methods-explained/
 * Stanford Javascript Crypto Library 
 > https://bitwiseshiftleft.github.io/sjcl/
 * apache spot
@@ -169,3 +171,4 @@ Apache Mahout is a library for scalable machine learning. Originally a subprojec
 * Clustrix
 * NuoDB
 * Cassandra
+
