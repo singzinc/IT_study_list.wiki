@@ -3,6 +3,8 @@ Study List
 # Web service
 * Spring MVC
 * Spring cloud
+* Spring cloud Ribbon
+* http://projects.spring.io/spring-cloud/spring-cloud.html#spring-cloud-ribbon-without-eureka
 * Hibernate
 * Struts
 * spring Aspect Oriented Programming (AOP)
