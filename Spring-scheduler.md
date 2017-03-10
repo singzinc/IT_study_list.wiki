@@ -59,3 +59,6 @@ every Christmas Day at midnight
 
 fire at 6 am every day 
 > 0 0 6 * * * 
+
+Fire at 10:15 AM every day during the year 2016
+> @Scheduled(cron = "0 15 10 * * ? 2016")   
