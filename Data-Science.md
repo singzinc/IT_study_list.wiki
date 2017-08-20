@@ -11,3 +11,6 @@ Introduction into machine learning problems and how to solve them
 
 ## Statistics for hackers
 
+## Probability distribution 
+Know tour common distributions and understand them
+> https://blog.cloudera.com/blog/2015/12/common-probability-distributions-the-data-scientists-crib-sheet/
