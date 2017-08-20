@@ -5,3 +5,9 @@ Introduction into machine learning problems and how to solve them
 
 ## elements of statistical learning
 
+
+## Bayesian Method for Hackers
+> https://github.com/CamDavidsonPilon/Probabilistic-Programming-and-Bayesian-Methods-for-Hackers
+
+## Statistics for hackers
+
