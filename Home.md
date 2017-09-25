@@ -179,6 +179,9 @@ Apache Mahout is a library for scalable machine learning. Originally a subprojec
 * soapui 
 * swagger
 
+# In-memory computing platform 
+Apache Ignite
+
 # Block chain
 * hyper ledger (JAVA)
 * https://www.ibm.com/blockchain/hyperledger.html
