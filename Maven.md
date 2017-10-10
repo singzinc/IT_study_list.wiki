@@ -34,3 +34,15 @@ Use dependency management imports to modularise your dependencyManagment section
 > mvn archetype:create-from-project
 > mvn archetype:update-local-catalog
 > mvn install
+
+
+# maven war plugin
+
+     <plugin>
+        <artifactId>maven-war-plugin</artifactId>
+        <version>3.2.0</version>
+        <configuration>
+          <archiveClasses>true</archiveClasses>
+        </configuration>
+      </plugin>
+
