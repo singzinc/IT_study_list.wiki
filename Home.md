@@ -19,6 +19,10 @@ Study List
 * Jqplot
 * Mozilla Popcorn
 * react.js
+* Yeoman
+* bower
+* yarn
+* Webpack
 
 # Web server
 * AeroGear
