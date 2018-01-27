@@ -200,3 +200,6 @@ Apache Ignite
 # blockchain
 * Deriving public keys
 * https://sevdev.hu/posts/2017-01-16-working-with-bitcoin-hd-wallets-ii.html
+* https://steemit.com/bitcoin/@sevcsik/working-with-bitcoin-hd-wallets-key-derivation
+* hierarchical deterministic wallet (HD wallet for short)
+* BIP44
