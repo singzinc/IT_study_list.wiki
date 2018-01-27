@@ -193,3 +193,10 @@ Apache Ignite
 
 # protocol
 * http://wamp-proto.org/compared/
+
+# Database connection
+* Hikari CP
+
+# blockchain
+* Deriving public keys
+* https://sevdev.hu/posts/2017-01-16-working-with-bitcoin-hd-wallets-ii.html
