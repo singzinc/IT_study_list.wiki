@@ -203,3 +203,5 @@ Apache Ignite
 * https://steemit.com/bitcoin/@sevcsik/working-with-bitcoin-hd-wallets-key-derivation
 * hierarchical deterministic wallet (HD wallet for short)
 * BIP44
+* Key derivation in HD wallets using the extended private key vs hardened derivation
+* ebook - http://chimera.labs.oreilly.com/books/1234000001802
